@@ -130,3 +130,7 @@
 2025-10-30 21:19:02,859 - INFO - ✅ Binance Futures Client initialized for Testnet.
 2025-10-30 21:19:03,926 - CRITICAL - Error placing take-profit-limit order: APIError(code=-2021): Order would immediately trigger.
 2025-10-30 21:19:03,928 - INFO - Command 'take-profit-limit' execution finished.
+2025-10-30 22:22:06,078 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 22:22:06,425 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 22:22:07,151 - CRITICAL - Error fetching balance: APIError(code=-2014): API-key format invalid.
+2025-10-30 22:22:07,151 - INFO - Command 'balance' execution finished.
