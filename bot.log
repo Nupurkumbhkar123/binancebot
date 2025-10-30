@@ -1,0 +1,132 @@
+2025-10-30 10:24:25,885 - INFO - Bot logging initialized.
+2025-10-30 10:26:49,093 - INFO - Bot logging initialized.
+2025-10-30 10:26:49,757 - INFO - Binance Futures Client initialized for Testnet.
+2025-10-30 10:26:50,259 - INFO - Binance Futures Client initialized for Testnet.
+2025-10-30 10:26:50,259 - INFO - Advanced Order Manager initialized.
+2025-10-30 10:26:50,259 - INFO - Fetching account balance for USDT.
+2025-10-30 10:26:50,259 - CRITICAL - An unexpected error occurred fetching account balance: 'Client' object has no attribute 'account'
+2025-10-30 10:26:50,259 - INFO - Command 'balance' execution finished.
+2025-10-30 10:41:32,871 - INFO - Bot logging initialized.
+2025-10-30 10:41:33,574 - INFO - Binance Futures Client initialized for Testnet.
+2025-10-30 10:41:34,188 - INFO - Binance Futures Client initialized for Testnet.
+2025-10-30 10:41:34,188 - INFO - Advanced Order Manager initialized.
+2025-10-30 10:41:34,188 - INFO - Fetching account balance for USDT.
+2025-10-30 10:41:34,188 - CRITICAL - An unexpected error occurred fetching account balance: 'Client' object has no attribute 'get_account_information'
+2025-10-30 10:41:34,188 - INFO - Command 'balance' execution finished.
+2025-10-30 10:41:56,242 - INFO - Bot logging initialized.
+2025-10-30 10:41:56,628 - INFO - Binance Futures Client initialized for Testnet.
+2025-10-30 10:41:56,953 - INFO - Binance Futures Client initialized for Testnet.
+2025-10-30 10:41:56,955 - INFO - Advanced Order Manager initialized.
+2025-10-30 10:41:56,955 - INFO - Fetching account balance for USDT.
+2025-10-30 10:41:56,955 - CRITICAL - An unexpected error occurred fetching account balance: 'Client' object has no attribute 'get_account_information'
+2025-10-30 10:41:56,955 - INFO - Command 'balance' execution finished.
+2025-10-30 10:44:40,489 - INFO - Bot logging initialized.
+2025-10-30 10:44:41,066 - INFO - Binance Futures Client initialized for Testnet.
+2025-10-30 10:44:41,333 - INFO - Binance Futures Client initialized for Testnet.
+2025-10-30 10:44:41,337 - INFO - Advanced Order Manager initialized.
+2025-10-30 10:44:41,337 - INFO - Fetching account balance for USDT.
+2025-10-30 10:44:41,337 - CRITICAL - An unexpected error occurred fetching account balance: 'Client' object has no attribute 'get_account_information'
+2025-10-30 10:44:41,337 - INFO - Command 'balance' execution finished.
+2025-10-30 10:51:42,075 - INFO - Bot logging initialized.
+2025-10-30 10:51:42,826 - INFO - Binance Futures Client initialized for Testnet.
+2025-10-30 10:51:43,131 - INFO - Binance Futures Client initialized for Testnet.
+2025-10-30 10:51:43,133 - INFO - Advanced Order Manager initialized.
+2025-10-30 10:51:43,133 - INFO - Fetching account balance for USDT.
+2025-10-30 10:51:43,133 - CRITICAL - An unexpected error occurred fetching account balance: 'Client' object has no attribute 'get_balances'
+2025-10-30 10:51:43,133 - INFO - Command 'balance' execution finished.
+2025-10-30 10:57:44,066 - INFO - Bot logging initialized.
+2025-10-30 10:57:45,308 - INFO - Advanced Order Manager initialized.
+2025-10-30 10:57:45,330 - INFO - Fetching Futures account balance for USDT.
+2025-10-30 10:57:46,786 - ERROR - Binance Request Error fetching account balance: BinanceRequestException: Invalid Response: 
+2025-10-30 10:57:46,787 - INFO - Command 'balance' execution finished.
+2025-10-30 11:01:43,458 - INFO - Bot logging initialized.
+2025-10-30 11:13:44,860 - INFO - Bot logging initialized.
+2025-10-30 11:14:08,161 - INFO - Bot logging initialized.
+2025-10-30 11:14:45,025 - INFO - Bot logging initialized.
+2025-10-30 11:15:58,731 - INFO - Bot logging initialized.
+2025-10-30 11:16:01,153 - INFO - Advanced Order Manager initialized.
+2025-10-30 11:16:01,153 - INFO - Fetching Futures account balance for USDT.
+2025-10-30 11:16:02,576 - ERROR - Binance Request Error fetching account balance: BinanceRequestException: Invalid Response: 
+2025-10-30 11:16:02,576 - INFO - Command 'balance' execution finished.
+2025-10-30 11:35:38,575 - INFO - Bot logging initialized.
+2025-10-30 11:38:03,399 - INFO - Bot logging initialized.
+2025-10-30 12:03:54,657 - INFO - Bot logging initialized.
+2025-10-30 12:03:55,177 - INFO - Binance Client initialized (testnet=False).
+2025-10-30 12:03:55,631 - INFO - Binance Client initialized (testnet=False).
+2025-10-30 12:03:55,631 - INFO - Advanced Order Manager initialized.
+2025-10-30 12:03:55,631 - INFO - Fetching account balance for USDT.
+2025-10-30 12:03:55,938 - ERROR - Binance API Error fetching balance: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+2025-10-30 12:03:55,938 - INFO - Command 'balance' execution finished.
+2025-10-30 12:04:38,813 - INFO - Bot logging initialized.
+2025-10-30 12:04:39,404 - INFO - Binance Client initialized (testnet=True).
+2025-10-30 12:04:39,786 - INFO - Binance Client initialized (testnet=True).
+2025-10-30 12:04:39,789 - INFO - Advanced Order Manager initialized.
+2025-10-30 12:04:39,793 - INFO - Fetching account balance for USDT.
+2025-10-30 12:04:39,970 - ERROR - Binance API Error fetching balance: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+2025-10-30 12:04:39,972 - INFO - Command 'balance' execution finished.
+2025-10-30 12:08:24,045 - INFO - Bot logging initialized.
+2025-10-30 12:08:24,570 - INFO - Binance Client initialized (testnet=True).
+2025-10-30 12:08:25,150 - INFO - Binance Client initialized (testnet=True).
+2025-10-30 12:08:25,150 - INFO - Advanced Order Manager initialized.
+2025-10-30 12:08:25,150 - INFO - Fetching account balance for USDT.
+2025-10-30 12:08:25,354 - ERROR - Binance API Error fetching balance: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+2025-10-30 12:08:25,354 - INFO - Command 'balance' execution finished.
+2025-10-30 12:13:56,077 - CRITICAL - Error fetching balance: APIError(code=-1022): Signature for this request is not valid.
+2025-10-30 12:13:56,079 - INFO - Command 'balance' execution finished.
+2025-10-30 12:14:42,381 - CRITICAL - Error fetching balance: APIError(code=-1022): Signature for this request is not valid.
+2025-10-30 12:14:42,386 - INFO - Command 'balance' execution finished.
+2025-10-30 12:15:07,035 - CRITICAL - Error fetching open orders: APIError(code=-1022): Signature for this request is not valid.
+2025-10-30 12:15:07,035 - INFO - Command 'open-orders' execution finished.
+2025-10-30 12:16:34,442 - CRITICAL - Error fetching balance: APIError(code=-1022): Signature for this request is not valid.
+2025-10-30 12:16:34,445 - INFO - Command 'balance' execution finished.
+2025-10-30 12:16:46,928 - CRITICAL - Error placing market order: APIError(code=-1022): Signature for this request is not valid.
+2025-10-30 12:16:46,937 - INFO - Command 'market' execution finished.
+2025-10-30 12:16:53,877 - CRITICAL - Error fetching open orders: APIError(code=-1022): Signature for this request is not valid.
+2025-10-30 12:16:53,880 - INFO - Command 'open-orders' execution finished.
+2025-10-30 12:20:22,169 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 12:20:22,574 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 12:20:23,495 - CRITICAL - Error fetching balance: APIError(code=-1022): Signature for this request is not valid.
+2025-10-30 12:20:23,495 - INFO - Command 'balance' execution finished.
+2025-10-30 12:26:31,163 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 12:26:31,423 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 12:26:31,801 - INFO - Command 'balance' execution finished.
+2025-10-30 12:42:47,440 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 12:42:47,787 - CRITICAL - Error placing stop-limit order: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2025-10-30 12:42:47,967 - CRITICAL - Error placing take-profit-limit order: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2025-10-30 12:42:48,401 - CRITICAL - Error placing take-profit-limit order: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2025-10-30 12:42:48,575 - CRITICAL - Error placing stop-limit order: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2025-10-30 12:42:48,575 - INFO - Simulated OCO (Two orders created).
+2025-10-30 18:09:18,096 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 18:09:18,583 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 18:09:19,460 - INFO - Command 'balance' execution finished.
+2025-10-30 18:21:03,846 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 18:21:05,220 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 18:21:29,447 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 18:21:31,080 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 18:21:31,995 - INFO - Market order placed: {'orderId': 7866469753, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'tcVrgKxT17VQRRhPLu7aFI', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1761828691930}
+2025-10-30 18:21:31,997 - INFO - Command 'market' execution finished.
+2025-10-30 18:21:53,925 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 18:21:54,822 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 18:23:47,807 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 18:23:49,089 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 18:23:50,122 - INFO - Market order placed: {'orderId': 7866692646, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'Ylr1jKsrgyzfvsjAQ1cO5S', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1761828829859}
+2025-10-30 18:23:50,127 - INFO - Command 'market' execution finished.
+2025-10-30 21:15:16,304 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 21:15:16,835 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 21:15:17,592 - INFO - Command 'balance' execution finished.
+2025-10-30 21:17:57,228 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 21:17:57,638 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 21:17:58,252 - INFO - Market order placed: {'orderId': 7883174243, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'O8rj7SXlsEnmVCUKebtHMl', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1761839278124}
+2025-10-30 21:17:58,252 - INFO - Command 'market' execution finished.
+2025-10-30 21:18:24,066 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 21:18:24,669 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 21:18:25,386 - CRITICAL - Error placing limit order: APIError(code=-4024): Limit price can't be lower than 102012.05.
+2025-10-30 21:18:25,386 - INFO - Command 'limit' execution finished.
+2025-10-30 21:18:43,828 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 21:18:44,327 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 21:18:45,361 - INFO - Stop-Limit order placed: {'orderId': 7883243603, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'JFIHjv7cdprhgx95E7qe6r', 'price': '65000.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'STOP', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '64900.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'STOP', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1761839325253}
+2025-10-30 21:18:45,361 - INFO - Command 'stop-limit' execution finished.
+2025-10-30 21:19:02,345 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 21:19:02,859 - INFO - ✅ Binance Futures Client initialized for Testnet.
+2025-10-30 21:19:03,926 - CRITICAL - Error placing take-profit-limit order: APIError(code=-2021): Order would immediately trigger.
+2025-10-30 21:19:03,928 - INFO - Command 'take-profit-limit' execution finished.
